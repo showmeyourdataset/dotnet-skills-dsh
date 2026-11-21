@@ -1,14 +1,17 @@
 {
   "name": "local-dotnet-skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Local DSH bundle that exposes the skills of a dotnet/skills source checkout.",
   "type": "module",
+  "main": "./index.js",
   "exports": {
+    ".": "./index.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
   "files": [
+    "index.js",
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",

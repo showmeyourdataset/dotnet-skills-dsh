@@ -162,7 +162,7 @@ try {
     }
 
     if ($new.Count -gt 0) {
-        Write-Host 'Новые корни, которых нет в customSkillDirs:'
+        Write-Host 'Новые корни, которых нет в roots:'
         foreach ($path in $new) {
             Write-Host "      - '$path'" -ForegroundColor Yellow
         }
@@ -184,7 +184,7 @@ try {
 
     if ($missing.Count -gt 0 -or $new.Count -gt 0) {
         Write-Host ''
-        Write-Host 'Структура плагинов изменилась: обновите customSkillDirs в .dsh-plugin/cordis.patch.yml.' -ForegroundColor Yellow
+        Write-Host 'Структура плагинов изменилась: обновите roots в .dsh-plugin/cordis.patch.yml.' -ForegroundColor Yellow
         exit 1
     }
 

@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Local .NET skills",
-    "description": "Adds the skills from this dotnet/skills checkout to every session in the profile. The bundle mounts the shipped filesystem skill provider on the 17 plugins/*/skills roots, so skills are read in place: after a manual upstream merge, edited SKILL.md files are picked up without copying or republishing. Changes to a skill body apply on the next load; added or removed skills appear after the provider refreshes. Turn the bundle off to remove these skills from the catalog."
+    "description": "Adds the skills from this dotnet/skills checkout to every session in the profile. A local provider reads the 17 plugins/*/skills roots in place and shortens catalog descriptions to 200 characters to keep the session catalog small; loaded skill bodies stay complete. After a manual upstream merge, edited SKILL.md files are picked up without copying or republishing. Turn the bundle off to remove these skills from the catalog."
   }
 }
