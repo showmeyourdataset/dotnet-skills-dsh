@@ -1,0 +1,29 @@
+# Local DSH bundle: expose the skills of this dotnet/skills checkout.
+#
+# The shipped filesystem provider discovers one level only:
+#   <root>/<skill-name>/SKILL.md
+# so every plugins/<plugin>/skills directory is listed as its own root.
+# After merging upstream, run scripts/sync-upstream.ps1 to check this list.
+- id: skill-filesystem
+  name: '@deepseek-ai/dsh-skill-filesystem'
+  disabled: false
+  config:
+    includeDefaultRoots: false
+    customSkillDirs:
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-advanced\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-ai\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-aspnetcore\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-blazor\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-data\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-diag\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-experimental\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-maui\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-msbuild\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-nuget\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-template-engine\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-test\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-test-migration\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-upgrade\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet-winforms\skills'
+      - 'C:\Users\anton\source\githubrepos\dotnet-skills-dsh\plugins\dotnet11\skills'
